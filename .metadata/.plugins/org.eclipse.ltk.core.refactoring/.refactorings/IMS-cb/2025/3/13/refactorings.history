@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring accessors="true" comment="Delete element from project &apos;IMS-cb&apos;&#x0D;&#x0A;- Original project: &apos;IMS-cb&apos;&#x0D;&#x0A;- Original element: &apos;IMS-cb/src/main/java/com.example.ims.config&apos;" description="Delete element" element1="/src\/main\/java=/optional=/true=/=/maven.pomderived=/true=/&lt;com.example.ims.config" elements="1" flags="589830" id="org.eclipse.jdt.ui.delete" resources="0" stamp="1743140600429" subPackages="false" version="1.0"/>
+</session>

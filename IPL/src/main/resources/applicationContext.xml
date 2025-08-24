@@ -1,0 +1,22 @@
+<!-- src/main/resources/applicationContext.xml -->
+
+<beans xmlns="http://www.springframework.org/schema/beans"
+       xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+       xsi:schemaLocation="http://www.springframework.org/schema/beans
+       http://www.springframework.org/schema/beans/spring-beans.xsd">
+
+    <!-- Define a sample Player -->
+    <bean id="player" class="com.example.ipl.Player">
+        <property name="id" value="1"/>
+        <property name="name" value="Virat Kohli"/>
+        <property name="team" value="RCB"/>
+        <property name="role" value="Batsman"/>
+        <property name="runs" value="500"/>
+        <property name="wickets" value="0"/>
+    </bean>
+
+    <!-- Define the PlayerService bean -->
+    <bean id="playerService" class="com.example.ipl.PlayerService">
+        <property name="player" ref="player"/>
+    </bean>
+</beans>

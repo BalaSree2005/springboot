@@ -1,0 +1,16 @@
+eclipse.preferences.version=1
+org.springframework.ide.eclipse.boot.wizard.PopularityTracker.data-jpa=6
+org.springframework.ide.eclipse.boot.wizard.PopularityTracker.mysql=9
+org.springframework.ide.eclipse.boot.wizard.PopularityTracker.web=12
+org.springframework.ide.eclipse.boot.wizard.PreferredSelections.artifactId=IMSWebApp
+org.springframework.ide.eclipse.boot.wizard.PreferredSelections.bootVersion=3.4.4
+org.springframework.ide.eclipse.boot.wizard.PreferredSelections.description=IMS web application
+org.springframework.ide.eclipse.boot.wizard.PreferredSelections.groupId=com.epam
+org.springframework.ide.eclipse.boot.wizard.PreferredSelections.javaVersion=17
+org.springframework.ide.eclipse.boot.wizard.PreferredSelections.language=java
+org.springframework.ide.eclipse.boot.wizard.PreferredSelections.name=IMS_webapp
+org.springframework.ide.eclipse.boot.wizard.PreferredSelections.packageName=com.epam.IMSWebApp
+org.springframework.ide.eclipse.boot.wizard.PreferredSelections.packaging=war
+org.springframework.ide.eclipse.boot.wizard.PreferredSelections.type=MAVEN
+org.springframework.ide.eclipse.boot.wizard.PreferredSelections.version=0.0.1-SNAPSHOT
+org.springframework.ide.eclipse.boot.wizard.initializr.url=https\://start.spring.io\n
